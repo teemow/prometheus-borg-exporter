@@ -8,6 +8,6 @@ permissions:
   pull-requests: write
 jobs:
   gitleaks:
-    uses: teemow/github-workflows/.github/workflows/gitleaks.yml@ede3103e66139457450c30d4a4c2c5d5c7a45ee0 # main
+    uses: teemow/github-workflows/.github/workflows/gitleaks.yml@2e22b8777cc5c4ba60044fbcaa92f329ebd6f508 # main
     with:
       runs-on: ubuntu-latest
